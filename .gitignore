@@ -1,0 +1,12 @@
+# 编译输出目录
+bin/
+obj/
+
+# Visual Studio 缓存
+.vs/
+*.user
+*.suo
+
+# 临时文件（Word 锁文件等）
+~$*
+*.tmp
